@@ -169,6 +169,14 @@
       diag_tipo: 'Gimnasio · ' + opt('members')[0] + ' socios',
       diag_puntos_fuga: r.weak.map(w => w.q.q).join(' | '),
       diag_respuestas: qs().map(q => q.key + ': ' + opt(q.key)[0]).join(' | '),
+      // informe completo para el correo al cliente
+      diag_nivel_titulo: r.level.title,
+      diag_nivel_texto: r.level.text,
+      diag_altas_perdidas_ano: fmt(r.joinsYear),
+      diag_bajas_sin_retencion_ano: fmt(r.savedYear),
+      diag_fuga_1: r.weak[0] ? r.weak[0].q.weak + ' (Paso ' + r.weak[0].q.step + ' del checklist)' : '',
+      diag_fuga_2: r.weak[1] ? r.weak[1].q.weak + ' (Paso ' + r.weak[1].q.step + ' del checklist)' : '',
+      diag_fuga_3: r.weak[2] ? r.weak[2].q.weak + ' (Paso ' + r.weak[2].q.step + ' del checklist)' : '',
       pagina: location.href
     });
     // no-cors: GHL recibe los datos aunque el navegador no pueda leer la respuesta
