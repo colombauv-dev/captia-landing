@@ -498,3 +498,5 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 600; line-height: 1
 
 .diag-legal { font-size: 11px; line-height: 1.5; color: var(--humo); margin-top: 2px; }
 .diag-legal a { text-decoration: underline; }
+
+.diag-note.diag-spam { font-size: 12px; margin-top: 4px; opacity: .8; }

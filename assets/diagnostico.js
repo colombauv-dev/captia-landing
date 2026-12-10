@@ -337,7 +337,8 @@
         <a class="btn-ghost" href="${DIAG.pdf}" target="_blank" rel="noopener">Descargar checklist (PDF)</a>
         <a class="btn" href="${DIAG.demo}">Ver cómo lo resuelve lortia</a>
       </div>
-      <p class="diag-note">También te lo enviamos a <b>${esc(contact.email)}</b>.</p>`;
+      <p class="diag-note">También te lo enviamos a <b>${esc(contact.email)}</b>.</p>
+      <p class="diag-note diag-spam">Si no lo ves en unos minutos, revisa la carpeta de spam o la pestaña Promociones.</p>`;
   }
 
   render();
